@@ -1,0 +1,79 @@
+<!doctype html>
+  <html lang="vi">
+  <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>tribuiproduction — Bắt đầu từ ý tưởng</title>
+<style>
+:root { --ink:#15302a; --muted:#5d7069; --paper:#f5f5ed; --accent:#246b54; }
+  * { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; background:var(--paper); color:var(--ink); font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+a { color:inherit; text-decoration:none; }
+a:focus-visible { outline:3px solid #db9c50; outline-offset:4px; }
+.wrap { width:min(1180px,calc(100% - 48px)); margin:auto; }
+header { display:flex; justify-content:space-between; align-items:center; gap:24px; min-height:88px; border-bottom:1px solid #d8ded4; }
+.brand { font-weight:800; letter-spacing:-.04em; font-size:1.25rem; }
+.brand span { color:var(--accent); }
+nav { display:flex; align-items:center; gap:28px; font-size:.88rem; font-weight:650; }
+nav a:hover, .text-link:hover { color:var(--accent); }
+.hero { display:grid; grid-template-columns:1.05fr .95fr; gap:clamp(40px,8vw,110px); align-items:center; padding:clamp(70px,10vw,130px) 0; }
+.eyebrow { color:var(--accent); font-size:.75rem; font-weight:800; letter-spacing:.16em; text-transform:uppercase; }
+h1 { font-size:clamp(3.4rem,6.5vw,6.4rem); line-height:.97; letter-spacing:-.065em; margin:24px 0; font-weight:750; }
+h1 em { color:var(--accent); font-family:Georgia,serif; font-weight:400; }
+.lead { max-width:470px; color:var(--muted); font-size:clamp(1rem,1.4vw,1.18rem); line-height:1.75; }
+.actions { display:flex; flex-wrap:wrap; gap:24px; align-items:center; margin-top:34px; font-size:.9rem; font-weight:700; }
+.button { display:inline-block; background:var(--ink); color:#fff; padding:16px 23px; border-radius:4px; transition:background .2s; }
+.button:hover { background:var(--accent); }
+.text-link { border-bottom:1px solid currentColor; padding:8px 0; }
+.art { position:relative; overflow:hidden; min-height:420px; display:flex; align-items:flex-end; padding:32px; background:#d9e7d9; }
+.art::before { content:""; position:absolute; width:78%; aspect-ratio:1; border:1px solid #8dae9f; border-radius:50%; top:7%; left:18%; box-shadow:0 0 0 45px rgba(45,105,84,.08),0 0 0 90px rgba(45,105,84,.05); }
+.art::after { content:""; position:absolute; width:45%; aspect-ratio:1; border-radius:50%; top:23%; left:35%; background:linear-gradient(145deg,#38846b,#173f33); }
+.art-label { position:relative; z-index:1; background:var(--paper); padding:18px 22px; font-size:.72rem; font-weight:750; letter-spacing:.12em; line-height:1.7; text-transform:uppercase; }
+.section { border-top:1px solid #d8ded4; padding:72px 0 90px; }
+.section-head { display:flex; justify-content:space-between; align-items:end; gap:30px; margin-bottom:42px; }
+h2 { font-size:clamp(2rem,4vw,3.4rem); letter-spacing:-.05em; line-height:1.05; margin:12px 0 0; }
+.section-note { color:var(--muted); max-width:350px; line-height:1.7; margin:0; }
+.cards { display:grid; grid-template-columns:repeat(3,1fr); border-top:1px solid #b8c8bc; }
+.card { padding:30px 28px 28px 0; }
+.card + .card { border-left:1px solid #b8c8bc; padding-left:28px; }
+.number { color:var(--accent); font-size:.8rem; font-weight:800; letter-spacing:.1em; }
+                .card h3 { font-size:1.2rem; letter-spacing:-.02em; margin:26px 0 10px; }
+.card p { color:var(--muted); line-height:1.7; margin:0; }
+footer { border-top:1px solid #d8ded4; display:flex; justify-content:space-between; gap:20px; padding:26px 0 40px; color:var(--muted); font-size:.82rem; }
+@media (max-width:760px) { header { min-height:72px; } nav { gap:14px; font-size:.78rem; } .hero { grid-template-columns:1fr; padding:72px 0; } .art { min-height:330px; } .section-head { display:block; } .section-note { margin-top:20px; } .cards { grid-template-columns:1fr; } .card, .card + .card { border-left:0; border-bottom:1px solid #b8c8bc; padding:25px 0; } footer { flex-direction:column; } }
+@media (max-width:420px) { .wrap { width:calc(100% - 32px); } nav a:first-child { display:none; } h1 { font-size:3.3rem; } }
+</style>
+  </head>
+  <body>
+  <div class="wrap">
+  <header>
+  <a class="brand" href="#top">tribui<span>production</span></a>
+  <nav aria-label="Điều hướng chính"><a href="#gioi-thieu">Giới thiệu</a><a href="#hanh-trinh">Hành trình</a><a href="https://github.com/tribuiproduction/tribuiproduction.github.io">GitHub ↗</a></nav>
+  </header>
+  <main id="top">
+  <section class="hero" id="gioi-thieu">
+  <div>
+  <p class="eyebrow">Một không gian sáng tạo</p>
+<h1>Bắt đầu từ<br><em>một ý tưởng.</em></h1>
+<p class="lead">Chào mừng đến với tribuiproduction — nơi bắt đầu hành trình tìm hiểu và xây dựng website.</p>
+<div class="actions"><a class="button" href="#hanh-trinh">Khám phá hành trình ↓</a><a class="text-link" href="https://github.com/tribuiproduction/tribuiproduction.github.io">Xem repository ↗</a></div>
+  </div>
+  <div class="art" aria-hidden="true"><div class="art-label">Ý tưởng / Khám phá<br>Tạo ra / Chia sẻ</div></div>
+</section>
+<section class="section" id="hanh-trinh">
+<div class="section-head">
+<div><p class="eyebrow">Từ ý tưởng đến website</p><h2>Từng bước, rõ ràng hơn.</h2></div>
+<p class="section-note">Mỗi website bắt đầu bằng việc khám phá, thử nghiệm và chia sẻ.</p>
+  </div>
+  <div class="cards">
+  <article class="card"><span class="number">01 / KHÁM PHÁ</span><h3>Tìm hiểu</h3><p>Tìm hiểu cách một website được tạo ra.</p></article>
+<article class="card"><span class="number">02 / XÂY DỰNG</span><h3>Thử nghiệm</h3><p>Khám phá cấu trúc, nội dung và giao diện.</p></article>
+<article class="card"><span class="number">03 / CHIA SẺ</span><h3>Xuất bản</h3><p>Đưa những gì đã làm lên web với GitHub Pages.</p></article>
+  </div>
+  </section>
+  </main>
+  <footer><strong>tribuiproduction</strong><span>Được xây dựng với GitHub Pages.</span></footer>
+</div>
+  </body>
+  </html>
